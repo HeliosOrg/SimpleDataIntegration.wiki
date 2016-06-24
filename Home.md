@@ -1,7 +1,7 @@
 Welcome to the SimpleDataIntegration wiki!
 
 ### Usage Notes
-See the [plugin usage article](https://github.com/HeliosOrg/SimpleDataIntegration/wiki/Plugin-Usage) for ideas and usage examples.
+See the [plugin usage article](https://github.com/HeliosOrg/SimpleDataIntegration/wiki/Plugin-Usage) for information on how to use the nodes and for usage examples.
 
 ### Installation Notes
 1. First, follow the [server setup article](https://github.com/HeliosOrg/SimpleDataIntegration/wiki/Server-Setup).
