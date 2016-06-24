@@ -9,6 +9,7 @@ The Simple Data Integration nodes in both the client (UE4) and the server are ge
 
 1. In the `input.json` file inside the `SimpleDataIntegrationServer` directory, specify the name (in upper camel case) and type (one of `int`, `bool`, `FString`, or `float`) of each variable you want to create a simple interface for in UE4. These names will correspond to both your server endpoints as well as the node headers in your Blueprints client. 
 2. Add the URL of your own server to the start of `input.json`. For example, in the sample below, your server URL would replace `http://ec2-54-100-240-19.us-west-1.compute.amazonaws.com/helios/`.
+3. **IMPORTANT** Make sure the `input.json` file in UE4 is the exact same as the one on the server.
 
 ```
 \\\ Sample input.json
