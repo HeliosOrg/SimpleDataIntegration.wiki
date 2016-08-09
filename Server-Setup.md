@@ -37,10 +37,12 @@ The Simple Data Integration nodes in both the client (UE4) and the server are ge
 }
 
 ```
+### 3) Start Redis
+Run `redis-server` to start your redis server.
 
-### 3) Run the server
+### 4) Run the server
 1. Run `node createServer.js` This creates a corresponding `server.js` file.
 2. Fire up the server by running `node server.js`. If you want your server to be persistent, install something like `forever` by running `npm install forever -g` and then run the server with `forever server.js`.
 
-### 4) Setup the plugin
+### 5) Setup the plugin
 1. Follow the [plugin setup instructions](https://github.com/HeliosOrg/SimpleDataIntegration/wiki/Plugin-Setup).
