@@ -39,7 +39,7 @@ The Simple Data Integration nodes in both the client (UE4) and the server are ge
 ```
 ### 3) Setup the database
 1. If you haven't already, install redis by following [these instructions](http://redis.io/topics/quickstart) or running `brew install redis` on Mac.
-2. Run `redis-server` to start your redis server, which serves as the database.
+2. Run `redis-server --daemonize yes` to start your redis server, which serves as the database.
 
 ### 4) Run the server
 1. Run `node createServer.js` This creates a corresponding `server.js` file.
